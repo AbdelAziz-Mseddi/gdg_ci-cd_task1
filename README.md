@@ -1,6 +1,6 @@
 # ChatApplication
 
-Author: Archana Mahajan
+The actual App was done by Archana Mahajan, I just cloned her repository and added the CI workflow part.
 
 This is a basic chat application using technologies such as AngularJS, NodeJS, Express and Socket.io.
 
