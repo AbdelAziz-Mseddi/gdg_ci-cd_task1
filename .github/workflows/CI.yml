@@ -3,7 +3,8 @@ name: chat_ci_workflow
 on:
   push:
     branches: [master]
-  pull_request: [master]
+  pull_request:
+    branches: [master]
 
 jobs:
   build-and-test:
