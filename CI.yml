@@ -1,0 +1,24 @@
+name: chat_ci_workflow
+
+on:
+  push:
+    branches: [master]
+  pull_request: [master]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout ChatApplication
+        uses: actions/checkout@v3
+      - name: SetUp Node.js 
+        uses: actions/setup-node@v3
+        with:
+          node-verison: '18'
+      - name: Install Dependencies
+        run: |
+          npm install 
+      - name: Run Tests
+        run: |
+          npm test
+

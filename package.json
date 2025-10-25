@@ -1,7 +1,7 @@
 {
   "name": "chatApp1",
   "version": "1.0.0",
-  "description": "",
+  "description": "a very simple chat app :p",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
